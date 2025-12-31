@@ -1,0 +1,7 @@
+{
+  "name": "Agence Echater Voyage et Service",
+  "description": "Une plateforme de voyage complète pour la réservation de vols, d'hôtels et l'assistance visa avec une interface moderne et réactive.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
